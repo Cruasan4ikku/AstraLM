@@ -1,0 +1,21 @@
+model:
+  n_layers: 14
+  d_model: 768
+  n_heads: 12
+  d_ff: 3072
+  seq_len: 128
+  vocab_size: 16001
+
+training:
+  lr: 2e-4
+  weight_decay: 0.01
+  batch_size: 8
+  grad_accum: 2
+  max_steps: 10000
+  save_every: 100
+  device: cuda
+
+generation:
+  temperature: 0.8
+  top_k: 50
+  max_new_tokens: 64
